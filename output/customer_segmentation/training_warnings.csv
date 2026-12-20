@@ -1,0 +1,11 @@
+Model,Convergence warnings
+Majority baseline,0
+Original decision tree,0
+Original KNN,0
+Original neural network,6
+Tuned decision tree,0
+Tuned KNN,0
+Tuned logistic regression,0
+Tuned neural network,0
+Tuned random forest,0
+Tuned categorical boosting,0

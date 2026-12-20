@@ -1,0 +1,82 @@
+{
+  "dataset": "Customer_Category_Classifier_Dataset.csv",
+  "dataset_sha256": "4245166ea666055eaeb151aecf2d16c346cdb230749eb064949684c965bf7355",
+  "seed": 42,
+  "train_rows": 6454,
+  "test_rows": 1614,
+  "cv_folds": 5,
+  "search_trials_per_model": 12,
+  "selection_metric": "CV accuracy",
+  "selected_classifier": "Tuned random forest",
+  "selected_classifier_test_accuracy": 0.5390334572490706,
+  "strongest_original_rerun_test_accuracy": 0.4993804213135068,
+  "probability_model": "Uncalibrated",
+  "frozen_confidence_threshold": 0.525,
+  "confidence_policy_target_met_in_training": true,
+  "test_policy": {
+    "Threshold": 0.525,
+    "Accepted": 609,
+    "Coverage": 0.37732342007434944,
+    "Accepted accuracy": 0.7192118226600985,
+    "Wilson 95% low": 0.6822316727093736,
+    "Wilson 95% high": 0.7534437122514386
+  },
+  "selected_k": 5,
+  "cluster_seed_stability_ari": 0.9967735948857083,
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "python": "3.11.9"
+  },
+  "best_parameters": {
+    "Tuned decision tree": {
+      "preprocessing__numeric__imputer__add_indicator": false,
+      "preprocessing__categorical__imputer__strategy": "constant",
+      "classifier__min_samples_leaf": 20,
+      "classifier__max_depth": null,
+      "classifier__ccp_alpha": 0.001
+    },
+    "Tuned KNN": {
+      "preprocessing__numeric__imputer__add_indicator": false,
+      "preprocessing__categorical__imputer__strategy": "most_frequent",
+      "classifier__weights": "uniform",
+      "classifier__p": 1,
+      "classifier__n_neighbors": 71
+    },
+    "Tuned logistic regression": {
+      "preprocessing__numeric__imputer__add_indicator": true,
+      "preprocessing__categorical__imputer__strategy": "constant",
+      "classifier__C": 0.1
+    },
+    "Tuned neural network": {
+      "preprocessing__numeric__imputer__add_indicator": true,
+      "preprocessing__categorical__imputer__strategy": "constant",
+      "classifier__learning_rate_init": 0.0005,
+      "classifier__hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "classifier__batch_size": 256,
+      "classifier__alpha": 1.0
+    },
+    "Tuned random forest": {
+      "preprocessing__numeric__imputer__add_indicator": false,
+      "preprocessing__categorical__imputer__strategy": "most_frequent",
+      "classifier__min_samples_leaf": 20,
+      "classifier__max_features": 0.6,
+      "classifier__max_depth": 10
+    },
+    "Tuned categorical boosting": {
+      "classifier__min_samples_leaf": 20,
+      "classifier__max_leaf_nodes": 7,
+      "classifier__max_iter": 350,
+      "classifier__learning_rate": 0.1,
+      "classifier__l2_regularization": 1.0
+    }
+  },
+  "evaluation_caveat": "The preserved holdout was inspected in earlier project work; this is not a new external test."
+}

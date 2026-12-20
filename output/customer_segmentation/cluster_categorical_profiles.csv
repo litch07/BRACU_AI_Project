@@ -1,0 +1,6 @@
+Cluster,Gender,Ever_Married,Graduated,Profession,Spending_Score,Var_1
+0,Female,No,Yes,Artist,Low,Cat_6
+1,Female,Yes,Yes,Artist,Low,Cat_6
+2,Male,Yes,Yes,Artist,Low,Cat_6
+3,Male,Yes,Yes,Artist,Low,Cat_6
+4,Male,No,No,Healthcare,Low,Cat_6
